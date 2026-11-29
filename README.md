@@ -1,11 +1,18 @@
 # Impact-of-Habits-on-Sleep
-Exploring the Impact of Digital Habits and Caffeine Intake on Sleep Quality
-
+## Exploring the Impact of Digital Habits and Caffeine Intake on Sleep Quality
 Authors: Iiris Vare, Semilla Tuberg
 
-Motivation & Goal:
+# Motivation & Goal
+Screen time and caffeine intake are part of many people’s daily routines. We wanted to see how these habits relate to sleep debt and how tired someone feels the next day.
 
-Files:
+We wanted to find out whether information available before bedtime could help predict two things: 
+1. a person’s sleep debt category
+2. a person's next-day fatigue score
 
-How to reproduce the analysis:
-1. 
+We cleaned the data... 
+
+The dataset contains 8,500 generated records, not measurements from real people. The results show how the models performed on this dataset, but we do not know how well they would work in real life.
+   
+# Files
+
+# How to reproduce the analysis
