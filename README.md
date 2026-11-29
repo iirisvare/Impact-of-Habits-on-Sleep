@@ -1,5 +1,6 @@
 # Impact-of-Habits-on-Sleep
 ## Exploring the Impact of Digital Habits and Caffeine Intake on Sleep Quality
+ID: E6
 Authors: Iiris Vare, Semilla Tuberg
 
 # Motivation & Goal
@@ -9,11 +10,10 @@ We wanted to find out whether information available before bedtime could help pr
 1. a person’s sleep debt category
 2. a person's next-day fatigue score
 
-We cleaned the data... 
-
 The dataset contains 8,500 generated records, not measurements from real people. The results show how the models performed on this dataset, but we do not know how well they would work in real life.
    
 # Files
 The dataset: https://www.kaggle.com/datasets/beamhonor0911/digital-insomnia-screen-habits-sleep
 
 # How to reproduce the analysis
+TBH
