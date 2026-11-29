@@ -1,6 +1,6 @@
 # Impact-of-Habits-on-Sleep
 ## Exploring the Impact of Digital Habits and Caffeine Intake on Sleep Quality
-ID: E6
+ID: E6 <br>
 Authors: Iiris Vare, Semilla Tuberg
 
 # Motivation & Goal
